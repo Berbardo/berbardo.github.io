@@ -10,7 +10,7 @@
             <img loading="lazy" class="post" src="{{ post.img | escape }}" style="position:absolute"/>
             {% endif %}
             {% if post.iframe %}
-            <video class="post" src="{{ post.iframe | escape }}" style="position:absolute" controls>
+            <video class="post" src="{{ post.iframe | escape }}" style="position:absolute" controls preload="metadata" playsinline>
                 <source src="{{ post.iframe | escape }}" type="video/mp4">
             </video>
             {% endif %}

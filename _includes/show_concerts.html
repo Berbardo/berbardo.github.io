@@ -18,7 +18,7 @@
         > </iframe>
         {% endif %}
         {% if post.video %}
-        <video loading="lazy" class="concert" src="{{ post.video | escape }}" controls>
+        <video loading="lazy" class="concert" src="{{ post.video | escape }}" controls preload="metadata" playsinline>
             <source src="{{ post.video | escape }}" type="video/mp4">
         </video>
         {% endif %}
@@ -29,7 +29,7 @@
     <div class="post concert">
     {% endif %}
         {% if post.video-vertical %}
-        <video loading="lazy" class="concert-vertical" src="{{ post.video-vertical | escape }}" controls>
+        <video loading="lazy" class="concert-vertical" src="{{ post.video-vertical | escape }}" controls preload="metadata" playsinline>
             <source src="{{ post.video-vertical | escape }}" type="video/mp4">
         </video>
         {% endif %}
