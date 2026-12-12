@@ -1,6 +1,9 @@
 <!DOCTYPE html>
-	<html>
+	<html lang="en">
         <head>
+            <meta charset="utf-8" />
+            <link rel="stylesheet" type="text/css" href="/css/nav.css">
+            <link rel="stylesheet" type="text/css" href="/css/rainbow.css">
             <!-- favicon -->
             <link rel="shortcut icon" type="image/x-icon" href="/favicon.ico?">
 
@@ -16,12 +19,11 @@
 
             <meta name="viewport" content="width=device-width, initial-scale=1.0">
             
-            <meta charset="utf-8" />
         </head>
+        <body>
         {% include rainbow.html content="berbardo's webpage" %}
         {% include nav_en.html %}
         <div class="body">
-            <body>
                 <div class="container">
                 
                 {{ content }}
@@ -42,7 +44,6 @@
                     
                     {% include footer.html %}
                 </div>
-            </body>
         </div>
 
         <div class="glitchbox-index" id="pagebutton">
@@ -193,4 +194,5 @@
                 { base: 'https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/' })
         </script>
 
+        </body>
 	</html>
