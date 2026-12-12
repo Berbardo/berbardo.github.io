@@ -13,13 +13,13 @@
     {% endif %}
         {% if post.link %}
         <iframe loading="lazy" class="concert" 
-            src={{post.link}} frameborder="0" allowfullscreen
+            src="{{ post.link | escape }}" frameborder="0" allowfullscreen
             allow="accelerometer clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
         > </iframe>
         {% endif %}
         {% if post.video %}
-        <video loading="lazy" class="concert" src={{post.video}} controls>
-            <source src={{post.video}} type="video/mp4">
+        <video loading="lazy" class="concert" src="{{ post.video | escape }}" controls>
+            <source src="{{ post.video | escape }}" type="video/mp4">
         </video>
         {% endif %}
     </div>
@@ -29,13 +29,13 @@
     <div class="post concert">
     {% endif %}
         {% if post.video-vertical %}
-        <video loading="lazy" class="concert-vertical" src={{post.video-vertical}} controls>
-            <source src={{post.video}} type="video/mp4">
+        <video loading="lazy" class="concert-vertical" src="{{ post.video-vertical | escape }}" controls>
+            <source src="{{ post.video-vertical | escape }}" type="video/mp4">
         </video>
         {% endif %}
         {% if post.link-vertical %}
         <iframe loading="lazy" class="concert-vertical"
-            src={{post.link-vertical}} frameborder="0" allowfullscreen
+            src="{{ post.link-vertical | escape }}" frameborder="0" allowfullscreen
             allow="accelerometer clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
         > </iframe>
         {% endif %}
@@ -45,7 +45,7 @@
         <div style="text-align: left">
         {% endif %}
         {% if post.img %}
-            <img loading="lazy" class="post" src={{post.img}} />
+            <img loading="lazy" class="post" src="{{ post.img | escape }}" />
         {% endif %}
         </div>
         <h4 class="post">{{ post.day }} - {{ post.title }}</h4>

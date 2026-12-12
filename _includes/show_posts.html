@@ -6,9 +6,9 @@
         {% else %}
         <div style="text-align: left">
         {% endif %}
-            <img loading="lazy" class="post" src={{post.img}} />
+            <img loading="lazy" class="post" src="{{ post.img | escape }}" />
         </div>
-        <a class="post" href={{ post.link }}>
+        <a class="post" href="{{ post.link | escape }}">
             <h4 class="post">{{ post.day }} - {{ post.title }}</h4>
             <p class="post">{{ post.text }}</p>
         </a>

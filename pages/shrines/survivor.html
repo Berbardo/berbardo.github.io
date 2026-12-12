@@ -39,7 +39,7 @@ ranking:
                     {% else %}
                     <div style="text-align: left">
                     {% endif %}
-                        <img loading="lazy" class="post" src={{post.img}} />
+                        <img loading="lazy" class="post" src="{{ post.img | escape }}" />
                     </div>
                     <a class="post">
                         <h4 class="post">{{ season_rank }} - {{ post.title }}</h4>
